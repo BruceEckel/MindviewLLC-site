@@ -31,8 +31,7 @@ Two magazine covers from the past.
 <img class="cover" src="/about/UnixReviewCoverHi.JPG" alt="Unix Review cover" width="960" height="1284">
 
 
-+ Site built from Markdown by a
++ Site built from Markdown with a
 <a href="https://github.com/BruceEckel/MindviewLLC-site" target="_blank">Python script</a>.
 
 + Graphics by <a href="http://www.Will-Harris.com">Daniel Will-Harris</a>
-
